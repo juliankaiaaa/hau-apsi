@@ -48,6 +48,10 @@ just know what to expect so nothing feels surprising:
 - **What stays the same:** write your code in `src/`, run `npm test` until it is
   green, and push to submit.
 
+> **Styling comes later.** Module 2 is about making things *work*. You make them
+> *look good* in Module 3, so plain, unstyled components are completely fine
+> here. Focus on behavior.
+
 ## Setup: creating a React app
 
 React on its own is just a library. To build an app you need a **build tool**
