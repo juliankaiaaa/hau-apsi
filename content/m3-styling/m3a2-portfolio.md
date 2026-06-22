@@ -86,11 +86,16 @@ rubric rewards.
 
 ## How it is graded
 
-See [ASSESSMENT.md](ASSESSMENT.md). Part is automated (it builds and runs, the
-section landmarks exist, a real styling approach is used, no horizontal scroll on
-mobile, screenshots captured at three widths) and part is a rubric your
-instructor scores from the design quality, responsiveness, consistency, and code
-organization, using the captured screenshots.
+Out of **100 points: 50 automated + 50 a design rubric** (the full rubric, with
+levels, is in [ASSESSMENT.md](ASSESSMENT.md)).
+
+- **Automated (50):** it builds and runs (10), uses a real styling approach (5),
+  the required section landmarks exist (25), and there is no horizontal scroll on
+  mobile (10).
+- **Design rubric (50):** visual design & hierarchy, responsive quality,
+  consistency / design system, accessibility, code organization, and
+  completeness / UX, scored by your instructor from your running app and the
+  screenshots captured at phone / tablet / desktop widths.
 
 > The automated part is a floor, not the goal. The rubric rewards a genuinely
 > polished, thoughtful, accessible design. Build something you are proud of.

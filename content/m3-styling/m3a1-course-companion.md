@@ -125,10 +125,16 @@ design rubric rewards.
 
 ## How it is graded
 
-See [ASSESSMENT.md](ASSESSMENT.md) for the full breakdown. In short: part is
-automated (it builds and runs, the flashcard contract behaves correctly, a real
-styling approach is used, no horizontal scroll on mobile) and part is a rubric
-your instructor scores from the look, feel, and code.
+Out of **100 points: 50 automated + 50 a design rubric** (the full rubric, with
+levels, is in [ASSESSMENT.md](ASSESSMENT.md)).
+
+- **Automated (50):** it builds and runs (10), uses a real styling approach (5),
+  the flashcard contract works (add / flip / delete) (25), and there is no
+  horizontal scroll on mobile (10).
+- **Design rubric (50):** visual design & hierarchy, responsive quality,
+  consistency / design system, accessibility, code organization, and
+  completeness / UX, scored by your instructor from your running app and the
+  published screenshots.
 
 ## Set up your repo
 
