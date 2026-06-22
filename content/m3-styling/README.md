@@ -70,10 +70,12 @@ design**:
 - Good use of the design ideas from `react-theory`: hierarchy, spacing,
   consistency, accessibility.
 
-> **How these are assessed** is described in your course workspace's assessment
-> notes. In short: part of the grade is automated (does it build, does the core
-> behavior work, is it responsive) and part is a rubric your instructor scores
-> from the look and feel. Build something you are proud to link on a CV.
+> **How these are graded: 100 points, split 50 / 50.** Fifty are automated (it
+> builds and runs, the required behavior works, it is responsive, it uses a real
+> styling approach); fifty are a **design rubric** your instructor scores (visual
+> design, responsive quality, consistency, accessibility, code organization, and
+> completeness). The full rubric with levels is in
+> [ASSESSMENT.md](ASSESSMENT.md). Build something you are proud to link on a CV.
 
 ---
 

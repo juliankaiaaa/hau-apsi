@@ -32,26 +32,35 @@ Your repo also publishes **screenshots of your app at phone, tablet, and desktop
 widths** on each push (linked from the Actions run). Use them to check your work
 looks right at every size.
 
-## The rubric (where the rest of the marks are)
+## The design rubric (the other 50 points)
 
-Your instructor scores these from your running app, the screenshots, and your
-code. This is what separates a project that merely passes from a great one.
+Your instructor scores these from your running app, the published screenshots,
+and your code. This is what separates a project that merely passes from a great
+one. Each row is scored on a sliding scale; the levels below are the guide.
 
-| Dimension | What earns marks |
+| Criterion | Max | Excellent (full marks) | Satisfactory (about 60-80%) | Needs work (about 0-40%) |
+| --- | --- | --- | --- | --- |
+| **Visual design & hierarchy** | 12 | clear focal points; intentional spacing, type, and color; polished | readable but plain or uneven | cluttered or unstyled |
+| **Responsive quality** | 8 | adapts gracefully at every width with sensible breakpoints | works but awkward at some sizes | only "does not overflow" |
+| **Consistency / design system** | 8 | one approach used well; reused components; a coherent look | mostly consistent, some drift | ad-hoc and inconsistent |
+| **Accessibility** | 8 | semantic elements, labelled controls, good contrast, keyboard-usable | partially addressed | ignored |
+| **Code organization** | 7 | sensible components and folders ([`react-theory/07`](../react-theory/07-project-structure-and-organization.md)), no dead code | okay structure | monolithic or messy |
+| **Completeness / UX** | 7 | Project 1: the flashcards are pleasant to study; Project 2: the portfolio feels finished | mostly there | thin or unfinished |
+
+**Design rubric total: 50 points.**
+
+## How the 100 points split
+
+| Part | Points |
 | --- | --- |
-| **Visual design** | clear hierarchy, consistent spacing/color/type, whitespace, polish |
-| **Responsiveness quality** | genuinely adapts across phone/tablet/desktop, not just "does not overflow" |
-| **Consistency / design system** | one styling approach used well; reused components; a coherent look |
-| **Accessibility** | semantic elements, labels, good contrast, keyboard-usable |
-| **Code organization** | sensible components and folders ([`react-theory/07`](../react-theory/07-project-structure-and-organization.md)), no dead code |
-| **Completeness / UX** | Project 1: the docs reader is usable and the flashcards are pleasant to study; Project 2: the portfolio feels finished |
+| Builds and runs | 10 |
+| Uses a real styling approach | 5 |
+| Required behavior / structure (the contract) | 25 |
+| Responsive (no horizontal scroll on mobile) | 10 |
+| **Automated baseline subtotal** | **50** |
+| Design rubric (the table above) | 50 |
+| **Total** | **100** |
 
-## Roughly how it adds up
-
-About **half** your grade is the automated baseline (it builds, runs, the
-required behavior works, it is responsive, it uses a real styling approach) and
-about **half** is the rubric (design, responsiveness quality, consistency,
-accessibility, and code). Your instructor sets the exact weights.
-
-> The automated checks guarantee a working app. The rubric rewards craft. Aim
-> past the floor: build something you would be proud to link on a CV.
+> The automated baseline guarantees a working, responsive app. The design rubric
+> rewards craft. Aim past the floor: build something you would be proud to link
+> on a CV. (Your instructor may adjust the exact weights, but this is the shape.)
