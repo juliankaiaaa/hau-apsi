@@ -47,3 +47,6 @@ get refreshed:
    **classCode** (it's in your repo name, e.g. `…-2255-…`).
 2. Read `content/` as new material appears.
 3. Start a `journal/` entry - see the template there.
+
+---
+📚 **These materials were authored by [tjakoen](https://github.com/tjakoen), built with Claude.** I use AI in the open, and I expect you to use it to learn the material, not to skip the learning. [How I actually work with AI →](https://tjakoen.github.io/notes/ten-times-zero)
