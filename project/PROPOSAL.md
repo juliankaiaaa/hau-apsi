@@ -18,3 +18,5 @@ Fill this in as your idea takes shape. It's a plan, not a contract - update it.
 
 ## Open questions
 *What are you unsure about?*
+
+## Amber Kaia Rebusa
