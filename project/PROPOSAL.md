@@ -3,7 +3,7 @@
 Fill this in as your idea takes shape. It's a plan, not a contract - update it.
 
 ## The idea
-*What are you building, in one or two sentences?*
+Portfolio or E-commerce Site
 
 ## Why
 *What problem does it solve, or what do you want to learn?*
